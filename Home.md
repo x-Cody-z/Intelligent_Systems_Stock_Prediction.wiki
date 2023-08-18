@@ -1,2 +1,3 @@
 # This Wiki page will contain the weekly reports for the assignment
 ## Week 1:
+[B1 Report.pdf](https://github.com/x-Cody-z/Intelligent_Systems_Stock_Prediction/files/12377446/B1.Report.pdf)
