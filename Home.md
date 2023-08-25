@@ -3,4 +3,4 @@
 [B1 Report.pdf](https://github.com/x-Cody-z/Intelligent_Systems_Stock_Prediction/files/12377446/B1.Report.pdf)
 
 ## Week 2:
-
+[B2 Report.pdf](https://github.com/x-Cody-z/Intelligent_Systems_Stock_Prediction/files/12438985/B2.Report.pdf)
