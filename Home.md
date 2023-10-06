@@ -13,3 +13,6 @@
 
 ## Week 5:
 [B5 Report.pdf](https://github.com/x-Cody-z/Intelligent_Systems_Stock_Prediction/files/12699427/B5.Report.pdf)
+
+## Week 6:
+[B6 Report.pdf](https://github.com/x-Cody-z/Intelligent_Systems_Stock_Prediction/files/12831288/B6.Report.pdf)
